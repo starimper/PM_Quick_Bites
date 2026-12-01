@@ -1,0 +1,8 @@
+target/
+.env
+.idea/
+*.iml
+*.log
+.DS_Store
+quickbites_backup.sql
+xcuserdata/
